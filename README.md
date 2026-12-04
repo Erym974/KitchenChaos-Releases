@@ -29,4 +29,4 @@ La liste des nouveautés de chaque version est sur la [page des versions](https:
 
 ## Problème ?
 
-Si une mise à jour échoue, le jeu se relance dans sa version précédente et le détail est écrit dans `update.log` (dossier temporaire : `%TEMP%` sous Windows, `/tmp` sous Linux). Tu peux toujours réinstaller à la main depuis la [dernière version](https://github.com/Erym974/KitchenChaos-Releases/releases/latest).
+Si une mise à jour échoue, le détail est écrit dans `update.log` (dossier temporaire : `%TEMP%` sous Windows, `/tmp` sous Linux). Réinstalle alors le jeu à la main (tes sauvegardes sont conservées) depuis la [dernière version](https://github.com/Erym974/KitchenChaos-Releases/releases/latest).
